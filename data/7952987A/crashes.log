@@ -1,0 +1,138 @@
+unix time 1796650044, process 28300
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0xb7706fe200 rcx 0x0 rdx 0x20c3173e401 rsi 0x1173259f0 rdi 0xb7706fe24c rsp 0xb7706fe220 rbp 0xb7706ff440
+  r8 0x400 r9 0xffffffff00000000 r10 0x7ff8d2a41f40 r11 0x246 r12 0x8 r13 0x0 r14 0x7ff8d1726c00 r15 0x20b9ce60cb0
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x96029
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x6da99b
+  #13 larp.exe+0x6e6cc5
+  #14 larp.exe+0xa24a30
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x20b9dceca10, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+
+unix time 1796733888, process 32992
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0xf4aefe800 rcx 0x0 rdx 0x19f9d41a401 rsi 0x1172f0880 rdi 0xf4aefe85c rsp 0xf4aefe830 rbp 0xf4aeffa50
+  r8 0x400 r9 0xffffffff00000000 r10 0x13472fa10 r11 0x246 r12 0x8 r13 0x0 r14 0x7ff8dfa66c00 r15 0x19e00340fb0
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x94b99
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x710b77
+  #13 larp.exe+0x71fdd4
+  #14 larp.exe+0xa4fc08
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x19e4a6d8ea0, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+
+unix time 1796739162, process 2408
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0xbecd2fe700 rcx 0x0 rdx 0x2831756d601 rsi 0x1173566a0 rdi 0xbecd2fe74c rsp 0xbecd2fe720 rbp 0xbecd2ff940
+  r8 0x400 r9 0xffffffff00000000 r10 0x134e19660 r11 0x246 r12 0x281825b4380 r13 0x0 r14 0x7ff8dfa66c00 r15 0x8
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x9cc39
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x764097
+  #13 larp.exe+0x760ce0
+  #14 larp.exe+0xab5586
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x281c4c6b7e0, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+
+unix time 1796742263, process 32256
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0x88661fe500 rcx 0x0 rdx 0x1ae9ade6501 rsi 0x112031620 rdi 0x88661fe50c rsp 0x88661fe4e0 rbp 0x88661ff700
+  r8 0x400 r9 0xffffffff00000000 r10 0x13295ea70 r11 0x246 r12 0x1ad003d4380 r13 0x0 r14 0x7ff8dfa66c00 r15 0x8
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x9cc39
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x764097
+  #13 larp.exe+0x760ce0
+  #14 larp.exe+0xab5586
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x1ad47f3bcb0, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+
+unix time 1796744054, process 30660
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0x479a0fe700 rcx 0x0 rdx 0x19dd2a61401 rsi 0x1173eaa00 rdi 0x479a0fe79c rsp 0x479a0fe770 rbp 0x479a0ff990
+  r8 0x400 r9 0xffffffff00000000 r10 0x133b0db70 r11 0x246 r12 0x19d803d4380 r13 0x0 r14 0x7ff8dfa66c00 r15 0x8
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x9cc39
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x764097
+  #13 larp.exe+0x760ce0
+  #14 larp.exe+0xab5586
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x19dfe8cb310, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+
+unix time 1796744411, process 21288
+larp: unhandled exception 0x80000003 at larp-image-b99f876b74d4a77f.dll+0x2279daa
+  rax 0x2 rbx 0x46a4bfe300 rcx 0x0 rdx 0x23b285fc401 rsi 0x11251d9a0 rdi 0x46a4bfe2fc rsp 0x46a4bfe2d0 rbp 0x46a4bff4f0
+  r8 0x400 r9 0xffffffff00000000 r10 0x1326f7500 r11 0x246 r12 0x239934d4380 r13 0x0 r14 0x7ff8dfa66c00 r15 0x8
+  #0  larp-image-b99f876b74d4a77f.dll+0x2279daa
+  #1  larp-image-b99f876b74d4a77f.dll+0xca33f4
+  #2  larp-image-b99f876b74d4a77f.dll+0x542680d
+  #3  larp-image-b99f876b74d4a77f.dll+0x21b6cee
+  #4  larp-image-b99f876b74d4a77f.dll+0x81269b
+  #5  larp.exe+0x9cc39
+  #6  larp-image-b99f876b74d4a77f.dll+0x53ec040
+  #7  larp-image-b99f876b74d4a77f.dll+0x53ebf3a
+  #8  larp-image-b99f876b74d4a77f.dll+0x661f0
+  #9  larp-image-b99f876b74d4a77f.dll+0x1d109c9
+  #10 larp-image-b99f876b74d4a77f.dll+0x5a91c0d
+  #11 larp-image-b99f876b74d4a77f.dll+0x56a1e5a
+  #12 larp.exe+0x764097
+  #13 larp.exe+0x760ce0
+  #14 larp.exe+0xab5586
+  #15 KERNEL32.DLL+0x2dda7
+  #16 ntdll.dll+0xc9c6c
+  the title's thread-local block at 0x23b28641140, +0x180 to +0x1c8: 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0 0x0
+

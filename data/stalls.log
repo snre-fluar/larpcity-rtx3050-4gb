@@ -1,0 +1,1 @@
+stall: no frame begun for 20 s (frame 103506); the submitting thread is between submissions (of 0 lists) for 1257.6 ms; 0 threads of ours noted a wait (7 more idle); guards' lock free (last taken by thread 17560 "larp-relay" 100 ms ago), journal's free (last taken by thread 25832 "" 1307 ms ago); reads in place 0 (first []), changes of mapping [], threads waiting 0
